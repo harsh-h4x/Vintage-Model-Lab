@@ -34,3 +34,13 @@ This measures wall-clock end-to-end generation (including prompt evaluation and 
 ## Limitations and licensing
 
 VintageLite's card reports Apache-2.0 and credits Qwen/Alibaba Cloud; upstream [model card](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) and [llama.cpp](https://github.com/ggml-org/llama.cpp) retain their own licenses. PocketAlert's card does not declare an artifact license; don't assume permission to redistribute its weights. Only original companion source and toy fixtures are included. No claim of production readiness, phone performance, real-world security accuracy, independent training of the Qwen derivative or affiliation with upstream providers.
+
+## Verified local terminal demo
+
+Toy weights produce a pattern score for known fixture wording and abstain on unfamiliar wording. Seven fixture tests pass. These are not results from the published model weights or a GPU/CPU benchmark.
+
+![Actual captured terminal output rendered for readability](assets/terminal-demo.png)
+
+[Silent animated transcript replay](assets/terminal-demo.gif) · [Exact command transcript](assets/terminal-demo.txt)
+
+The PNG and GIF are rendered from a real Linux/Python execution on synthetic examples, not a native screen recording. No network or external credentials were used.

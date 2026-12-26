@@ -1,0 +1,28 @@
+Vintage Model Lab: captured Linux terminal output
+Published code f739943eb650a795cc4bad31a3d46db494fa43f7
+Local toy-fixture inference • not a model benchmark
+
+$ python pocketalert.py --weights fixtures/toy-weights.json --text 'fictional calendar reminder'
+{
+  "pattern_score": 0.18242552380635632,
+  "known_words": 1,
+  "abstain": false,
+  "warning": "Educational pattern score only; not a safety verdict."
+}
+Exit code: 0
+
+$ python pocketalert.py --weights fixtures/toy-weights.json --text 'unfamiliar wording'
+{
+  "pattern_score": 0.5,
+  "known_words": 0,
+  "abstain": true,
+  "warning": "Educational pattern score only; not a safety verdict."
+}
+Exit code: 0
+
+$ python -m unittest discover -s tests -q
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+Exit code: 0
