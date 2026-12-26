@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this companion, cite it and the upstream model cards separately."
+title: Vintage Model Lab
+type: software
+authors:
+  - family-names: Sharma
+    given-names: Harsh
+repository-code: https://github.com/harsh-h4x/Vintage-Model-Lab
+abstract: "Local reproducibility companion for published experimental models; no model weights or claims of independent model training."
