@@ -1,6 +1,6 @@
 # Vintage Model Lab
 
-Local reproducibility companion for two experimental models published by Vintageitself. No weights are distributed here. No external API, account, agent execution or live security decisions are needed to run the fixture tests.
+Inference and evaluation scripts for two experimental models published on Hugging Face by Vintageitself. Model weights are distributed in their original model repositories; fixture tests run locally without accounts, APIs, agent execution or live security decisions.
 
 [![Models on Hugging Face](https://img.shields.io/badge/Hugging%20Face-Vintageitself-yellow)](https://huggingface.co/Vintageitself)
 
