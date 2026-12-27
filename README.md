@@ -1,5 +1,7 @@
 # Vintage Model Lab
 
+**[Try the live Vintage Model Evaluation app →](https://harsh-h4x.github.io/demos/research/models/)** — Load the pinned published PocketAlert coefficients or the toy fixture and calculate a local pattern score in the browser. Includes reproducibility links for VintageLite, not browser GGUF inference.
+
 Inference and evaluation scripts for two experimental models published on Hugging Face by Vintageitself. Model weights are distributed in their original model repositories; fixture tests run locally without accounts, APIs, agent execution or live security decisions.
 
 [![Models on Hugging Face](https://img.shields.io/badge/Hugging%20Face-Vintageitself-yellow)](https://huggingface.co/Vintageitself)
