@@ -1,0 +1,32 @@
+name: Inference fixture verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - name: Verify actual scorer entry point
+        shell: python
+        run: |
+          import json, subprocess, sys
+          def score(text):
+              result = subprocess.run([sys.executable, "pocketalert.py", "--weights", "fixtures/toy-weights.json", "--text", text], check=True, capture_output=True, text=True)
+              return json.loads(result.stdout)
+          known = score("fictional calendar reminder")
+          assert known["known_words"] == 1 and not known["abstain"]
+          assert abs(known["pattern_score"] - 0.18242552380635632) < 1e-10
+          assert score("zyxwv")["abstain"]
+      - run: python vintage_benchmark.py --help
