@@ -22,6 +22,8 @@ python pocketalert.py --weights fixtures/toy-weights.json --text "fictional cale
 
 The fixture contains two invented coefficients, not PocketAlert weights. Its results test plumbing, not model accuracy. To run the actual classifier, manually download the published [weights.json](https://huggingface.co/Vintageitself/PocketAlert/blob/a0a488c4137017e9fda7b15aa4ac49a61eb82353/weights.json) and substitute its local path. The scorer uses binary English word presence, stable logistic sigmoid, and abstains on completely unfamiliar wording. Not a scam detector or safety verdict. Do not supply real messages or personal information.
 
+GitHub Actions runs the fixture unit tests and the actual scorer command on Windows and Linux with Python 3.10 and 3.12. It deliberately does not download large model weights.
+
 ## Local VintageLite inference benchmark (optional)
 
 Download the published [GGUF](https://huggingface.co/Vintageitself/VintageLite-1.5B-IT-GGUF/blob/d1b627d985f61ad85012707e778dac59a91059a2/VintageLite-1.5B-Q4_K_M.gguf) (1,117,327,488 bytes). The benchmark verifies its published SHA-256 before importing the runtime. A fresh venv is recommended.
